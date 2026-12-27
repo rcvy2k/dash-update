@@ -1,8 +1,8 @@
 {
   "version": "1.1.0",
-  "build": 256,
-  "file": "dash_256.bin.enc",
-  "notes": "Build 256 (canal de desenvolvimento)",
+  "build": 257,
+  "file": "dash_257.bin.enc",
+  "notes": "Build 257 (canal de desenvolvimento)",
   "mod": 14,
   "modfile": "modulo_14.bin.enc"
 }
