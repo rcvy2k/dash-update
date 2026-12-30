@@ -1,8 +1,10 @@
 {
   "version": "1.2.0",
-  "build": 296,
-  "file": "dash_296.bin.enc",
-  "notes": "Build 296 (canal de desenvolvimento)",
+  "build": 297,
+  "file": "dash_297.bin.enc",
+  "notes": "Build 297 (canal de desenvolvimento)",
   "mod": 14,
-  "modfile": "modulo_14.bin.enc"
+  "modfile": "modulo_14.bin.enc",
+  "film": 1,
+  "filmfile": "filme_1.bin.enc"
 }
