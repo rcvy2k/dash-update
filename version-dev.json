@@ -1,8 +1,8 @@
 {
   "version": "1.2.0",
-  "build": 300,
-  "file": "dash_300.bin.enc",
-  "notes": "Build 300 (canal de desenvolvimento)",
+  "build": 301,
+  "file": "dash_301.bin.enc",
+  "notes": "Build 301 (canal de desenvolvimento)",
   "mod": 14,
   "modfile": "modulo_14.bin.enc",
   "film": 3,
