@@ -1,10 +1,12 @@
 {
   "version": "1.2.0",
-  "build": 305,
-  "file": "dash_305.bin.enc",
-  "notes": "Build 305 (canal de desenvolvimento)",
+  "build": 312,
+  "file": "dash_312.bin.enc",
+  "notes": "Build 312 (canal de desenvolvimento)",
   "mod": 14,
   "modfile": "modulo_14.bin.enc",
   "film": 3,
-  "filmfile": "filme_3.bin.enc"
+  "filmfile": "filme_3.bin.enc",
+  "panel": 8,
+  "panelfile": "painel_8.bin.enc"
 }
