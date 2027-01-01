@@ -1,0 +1,63 @@
+[332]
++ Painel Race em simulação: arraste o dedo para a direita com o carro parado
+[331]
++ Mapeamento de corrida: grava rodas, volante e freio com um toque
+[330]
++ Se a tela falhar ao ligar, a dash tenta de novo sozinha
+* Voltímetro e relógio mais leves
+* Textos mais claros no aviso de bateria e nas falhas com motor frio
+[329]
+* O aprendizado da Sentinela fica protegido se a dash precisar voltar para uma versão anterior
+* Partida mais lisa: a gravação da viagem não prende mais a tela quando o motor liga
+[328]
+- O abastecimento podia não ser registrado quando você saía logo do posto
+* Relatório: a tensão da bateria agora é medida durante a partida
+* Relatório: a temperatura máxima passa a valer para os últimos 30 dias de uso
+* Falhas com o tanque quase vazio não contam mais como combustível ruim
+[327]
+- A Sentinela podia parar de ler um sensor do motor até reiniciar a dash
+- A luz da injeção podia piscar e o alerta voltar sozinho depois do CIENTE
+* Tela mais leve quando a luz EPC está acesa
+[326]
+- Os alertas podiam parar de aparecer depois de semanas sem reiniciar a dash
+[325]
+- A tela podia ficar preta ao verificar se havia atualização
+- A dash baixava a atualização inteira em vez de só o que mudou
+[324]
+* Sentinela: a aba Motor ganhou setas para você ler o texto inteiro
+- O painel RedFlash podia congelar ao abrir com uma luz de aviso acesa
+[323]
++ Pergunta na tela quando sai uma versão nova: Sim, Não ou Detalhes da versão
++ Detalhes da versão: mostra o que mudou antes de você atualizar
+* As próximas atualizações baixam só o que mudou: bem mais rápidas
+[321]
++ A tela mostra a porcentagem durante a atualização
+[320]
++ Painel Cyber: piscas, lanternas e faróis aparecem no carro em 3D
+* Painel Cyber: a barra do giro acompanha o número na hora
+* Painel RedFlash: o km/l ficou igual ao da Tela Padrão
+* O cartão de memória se organiza sozinho e apaga as gravações mais antigas
+- A página para baixar arquivos no celular não abria com alguns painéis
+- O tanque podia aparecer com 0 % logo depois da partida
+[319]
++ Painel RedFlash: mais um campo no centro para você escolher a informação
++ O chassi do carro aparece também nos painéis RedFlash e Cyber
+- Os avisos da Sentinela não apareciam nos painéis RedFlash e Cyber
+[318]
+* Painel Cyber: efeitos de falha na tela mais visíveis e espalhados
+[317]
+* Atualização mais segura: se a versão nova não entrar, a dash tenta de novo sozinha
+- A imagem do painel Cyber perdia o alinhamento de tempos em tempos
+[316]
++ Novo painel Cyber, com o carro em 3D e efeitos opcionais
+[315]
+- O painel RedFlash podia não voltar depois de trocar de tela
+- O valor do turbo podia aparecer por cima do menu
+[314]
+* Troca de painel mais suave, sem a imagem pular
+* O menu abre com movimento mais fluido
+[313]
+- Informações antigas apareciam por um instante ao trocar de painel
+[312]
++ Painel RedFlash: dois campos abaixo da marcha para você escolher
++ Painel RedFlash: símbolo ECO na tela
